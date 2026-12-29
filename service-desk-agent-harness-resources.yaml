@@ -8,7 +8,7 @@ Resources:
       AllowedTools:
         - "*"
       ExecutionRoleArn: arn:aws:iam::196715057542:role/service-role/AmazonBedrockAgentCoreHarnessDefaultServiceRole-t86iu
-      HarnessName: service_desk_agent_cft_ci-cd-0101
+      HarnessName: service_desk_agent_cft_001
       Memory:
         AgentCoreMemoryConfiguration:
           Arn: arn:aws:bedrock-agentcore:us-east-1:196715057542:memory/agent_agentcore_mem-D7HEob2I8v
