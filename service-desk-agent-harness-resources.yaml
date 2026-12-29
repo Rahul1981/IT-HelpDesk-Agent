@@ -1,5 +1,5 @@
 AWSTemplateFormatVersion: "2010-09-09"
-Description: IT Service Desk agent - Amazon Bedrock AgentCore Harness 
+Description: IT Service Desk agent - Amazon Bedrock AgentCore Harness. 
 
 Resources:
   ServiceDeskHarness:
